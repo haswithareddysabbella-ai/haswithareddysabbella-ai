@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Haswitha Reddy 👋
 
-<!--
-**haswithareddysabbella-ai/haswithareddysabbella-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 Who am I?
+I'm a Computer Science Engineering student at KL University, passionate about technology, software development, and solving real-world problems.
 
-Here are some ideas to get you started:
+### 🚀 What am I currently working on?
+- Exploring Artificial Intelligence and Machine Learning.
+- Learning Cybersecurity and Ethical Hacking.
+- Improving my Data Structures and Algorithms skills.
+- Building projects using Java, Python, and modern technologies.
+- Exploring Cloud Computing and AWS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What tools and technologies do I use?
+- **Languages:** Java, Python, C
+- **Web Development:** HTML, CSS, JavaScript
+- **Backend:** FastAPI, Spring Boot
+- **Databases:** MySQL, PostgreSQL, MongoDB
+- **Cloud:** AWS
+- **Tools:** Git, GitHub, VS Code, Postman
+
+### 📫 How to reach me?
+- **GitHub:** https://github.com/haswithareddysabbella-ai
+- **LinkedIn:** www.linkedin.com/in/sabbella-haswithareddy-96593b374
+- **Email:** haswithareddysabbella@gmail.com
+
+---
+
+*Learning every day. Building something better every day. 🚀*
